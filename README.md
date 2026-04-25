@@ -21,7 +21,7 @@ This is a simple Python-based Number Guessing Game developed as part of my inter
    python guess_game.py
 
 ## 📂 Project Structure
-- guess_game.py → main program file
+- guess.py → main program file
 
 ## 📖 Learning Outcome
 This project helped me understand:
